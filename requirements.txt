@@ -1,0 +1,29 @@
+# Kinesia - 3D Biomechanics Analysis
+# Core
+numpy>=1.26
+opencv-python>=4.8
+supervision>=0.21
+
+# RF-DETR (local on-device detection)
+# Requires PyTorch; install torch first matching your platform:
+#   pip install torch torchvision
+rfdetr>=0.1.0
+
+# Roboflow hosted inference (optional fallback)
+roboflow>=1.1.0
+inference>=0.9.0
+
+# MediaPipe pose
+mediapipe>=0.10.14
+
+# 3D visualization
+matplotlib>=3.8
+
+# Web UI server
+fastapi>=0.100
+uvicorn[standard]>=0.23
+python-multipart>=0.0.5
+websockets>=11.0
+
+# SAM3 segmentation (optional, requires CUDA)
+# transformers>=5.0  # uncomment when SAM3 + CUDA available
